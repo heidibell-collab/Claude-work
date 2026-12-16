@@ -1,0 +1,441 @@
+{
+  "version": "2026-12-16",
+  "owner": "Commercial Operations, Checkout.com",
+  "classification": "Internal",
+  "sources": [
+    {
+      "name": "EEA & UK Onboarding requirements",
+      "url": "https://docs.google.com/spreadsheets/d/1lMbcAPthp2GYS6n7qpbtKsxXUqCFvQWV40r79T-yNVY/edit"
+    },
+    {
+      "name": "MENA Onboarding Requirements",
+      "url": "https://docs.google.com/spreadsheets/d/1W8ayaCLAk_jy8GqT0EoSqp3kxIqBOZYjT3TMTYPFM5A/edit"
+    },
+    {
+      "name": "APAC Onboarding Requirements",
+      "url": "https://docs.google.com/spreadsheets/d/1cKnVuWTlJ8gjwtw6Rb-QpUWKlVRgyqx-2_cqyMrt3Os/edit"
+    },
+    {
+      "name": "NORAM Onboarding Requirements.xlsx",
+      "url": "https://drive.google.com/file/d/1hjMO3CuB7pebgBjWc-8gzUApJRW6MpmX/view"
+    }
+  ],
+  "entities": [
+    {
+      "id": "uk",
+      "region": "EEA & UK",
+      "name": "Checkout Ltd (UK)",
+      "short": "CKO LTD"
+    },
+    {
+      "id": "eea",
+      "region": "EEA & UK",
+      "name": "Checkout SAS (EEA)",
+      "short": "CKO SAS"
+    },
+    {
+      "id": "uae",
+      "region": "MENA",
+      "name": "CKO UAE (acquiring model)",
+      "short": "CKO UAE"
+    },
+    {
+      "id": "mena_gw",
+      "region": "MENA",
+      "name": "CKO MENA (gateway-only model)",
+      "short": "CKO MENA"
+    },
+    {
+      "id": "sg",
+      "region": "APAC",
+      "name": "CKO Singapore",
+      "short": "CKO SG"
+    },
+    {
+      "id": "hk",
+      "region": "APAC",
+      "name": "CKO Hong Kong",
+      "short": "CKO HK"
+    },
+    {
+      "id": "au",
+      "region": "APAC",
+      "name": "CKO Australia",
+      "short": "CKO AU"
+    },
+    {
+      "id": "nz",
+      "region": "APAC",
+      "name": "CKO New Zealand",
+      "short": "CKO NZ"
+    },
+    {
+      "id": "jp",
+      "region": "APAC",
+      "name": "CKO Japan",
+      "short": "CKO JP"
+    },
+    {
+      "id": "usa",
+      "region": "NORAM",
+      "name": "CKO USA",
+      "short": "CKO USA"
+    },
+    {
+      "id": "canada",
+      "region": "NORAM",
+      "name": "CKO Canada",
+      "short": "CKO Canada"
+    }
+  ],
+  "requirements": [
+    {
+      "section": "KYB",
+      "item": "Proof of existence / company extract",
+      "values": {
+        "uk": "Certificate of incorporation or extract from the local company registry. Companies House works best here.",
+        "eea": "Certificate / Act of Incorporation, downloaded less than 3 months ago. On KYCKR or the local registry the download date is noted on the document. Check that:\n- Registered number matches what the merchant supplied\n- Registered office address is accurate\n- Principal business address is accurate",
+        "uae": "- UAE trade licence\n- Where applicable, the financial licence for regulated activities (CBUAE, DFSA, ADGM, SCA, VARA)",
+        "mena_gw": "- Local commercial register / trade licence\n- KSA only: the CR is no longer issued in the usual format, so we currently accept the PDF extract from the public register.",
+        "sg": "ACRA Bizfile extract\n- Merchant can provide\n- Can be purchased from KYCKR internally",
+        "hk": "NAR1, or NNC1 for newly incorporated entities\n- Merchant can provide\n- Can be purchased from KYCKR internally",
+        "au": "ASIC extract\n- Merchant can provide\n- Can be purchased from KYCKR internally",
+        "nz": "NZ business extract\n- Publicly available from the NZ Business Registry",
+        "jp": "Certificate of All Historical Matters\n- Can be purchased by the Japan commercial team if the merchant does not provide it with the MAF",
+        "usa": "Not required",
+        "canada": "Covered by the business filing / Corporate Profile Report below"
+      },
+      "ask_merchant": true
+    },
+    {
+      "section": "KYB",
+      "item": "Ownership structure chart",
+      "values": {
+        "uk": "Understand ownership and ultimate beneficial ownership:\n- Shareholding % of all intermediate and parent entities, with name and country of incorporation\n- Names of all UBOs owning 25% or more\n- Sources: registry extracts, articles, audited annual report, Companies House\n\nIf ownership can't be established from those, obtain a signed ownership structure chart from the merchant:\n- Signed and dated by a legal representative of the contracting entity (current director)\n- Dated within the past 12 months of MAF submission\n\nIf no UBO owns 25%+, a controlling person must be identified AND verified (senior management, e.g. CEO). Only exception: listed entities and their subsidiaries, where the control person only needs to be identified.",
+        "eea": "Understand ownership and ultimate beneficial ownership:\n- Majority shareholder(s) (>25%)\n- Shareholding % of all intermediate and parent entities, with name and country of incorporation\n- Names of all UBOs owning 25% or more\n\nSources: 1. registry extract, 2. latest articles of association, 3. latest audited annual report, 4. shareholder structure chart (including % of shares) certified by a competent authority (notary, lawyer, solicitor, qualified chartered accountant) and dated within 12 months of the application date.\n\nIf certification is by an officer who is NOT an employee, the signed document is accepted with no further controls. If the officer IS an employee: verify on the public registry / BAR member database that the officer is registered; if you can't verify, request a certificate proving membership / independence and accept the certified doc as is; if doubt remains, give a rationale and escalate to SAS Compliance.\n\nIMPORTANT: Checkout SAS ALWAYS requires a UBO / controlling person to be identified and verified. UBO = owns directly or indirectly more than 25% of capital or voting rights, or exercises control by any other means, or — in the last resort — the individual who combines Legal Representative and Authorised Signatory. If the Authorised Signatory is not the Legal Representative, select one of the Legal Representatives as Controlling Person.\nIf no individual can be identified as UBO it is a blocking issue for onboarding — escalate to SAS Compliance.",
+        "uae": "Required if the ownership structure is complex.\n- Signed and dated by a legal representative (director, signatory, compliance officer, senior management)\n- Dated within 12 months of MAF submission\n- Must show full legal names (entities and individuals), country of incorporation and % of ownership",
+        "mena_gw": "Not required",
+        "sg": "Required if the ownership structure is complex.\n- Signed and dated by a legal representative (director, signatory, compliance officer, senior management)\n- Dated within 12 months of MAF submission",
+        "hk": "Required if the ownership structure is complex.\n- Signed and dated by a legal representative\n- Dated within 12 months of MAF submission",
+        "au": "Required if the ownership structure is complex.\n- Signed and dated by a legal representative\n- Dated within 12 months of MAF submission",
+        "nz": "Required if the ownership structure is complex.\n- Signed and dated by a legal representative\n- Dated within 12 months of MAF submission",
+        "jp": "Required if the ownership structure is complex.\n- Signed and dated by the Representative Director (or stamped with the registered company seal)\n- Dated within 12 months of MAF submission",
+        "usa": "Not required",
+        "canada": "Required.\n- Signed and dated by a legal representative (director, signatory, compliance officer, senior management)\n- Must confirm whether any individuals directly or indirectly own 25% or more of the applying entity\n- OR an official government document confirming direct / indirect UBO information\n- Dated within 12 months of MAF submission"
+      },
+      "ask_merchant": true,
+      "long_lead": true
+    },
+    {
+      "section": "KYB",
+      "item": "Memorandum & Articles of Association / company constitution",
+      "values": {
+        "uk": "MOA or AOA — available at Companies House",
+        "eea": "MOA or AOA, latest version available. Merchant to provide, or download from the local registry or KYCKR where available.",
+        "uae": "Required, to evidence authority / ownership of individuals (signatory, UBOs, control person)",
+        "mena_gw": "Required only if the authorised signatory is not stated on the CR, to evidence their authority. Can also be a power of attorney.",
+        "sg": "Required — merchant to provide",
+        "hk": "Not required",
+        "au": "Not required",
+        "nz": "Not required",
+        "jp": "Not required",
+        "usa": "Not required",
+        "canada": "Most recent business filing (or Corporate Profile Report) from the province of registration.\nShould show entity name, registered address and appointed directors."
+      },
+      "ask_merchant": true
+    },
+    {
+      "section": "KYB",
+      "item": "Tax registration certificate",
+      "values": {
+        "uae": "Required.\n- Can be waived if the merchant is new to the region and has not yet reached the minimum annual sales threshold of USD 375k\n- The merchant must still share the 10-digit TIN even if not yet VAT registered",
+        "mena_gw": "Required for KSA only"
+      },
+      "ask_merchant": true
+    },
+    {
+      "section": "KYB",
+      "item": "Proof of address (entity)",
+      "values": {
+        "uk": "Not required unless explicitly requested following UW / compliance assessment",
+        "eea": "Not required unless explicitly requested following UW / compliance assessment",
+        "uae": "Not required — the address on the trade licence is sufficient",
+        "mena_gw": "Not required",
+        "sg": "Required — merchant to provide, dated within 3 months of MAF submission",
+        "hk": "Not required",
+        "au": "Required — merchant to provide, dated within 3 months of MAF submission",
+        "nz": "Required — merchant to provide, dated within 3 months of MAF submission",
+        "jp": "Not required",
+        "usa": "Not required",
+        "canada": "Should be included in the business filing / Corporate Profile Report above"
+      },
+      "ask_merchant": true
+    },
+    {
+      "section": "KYC",
+      "item": "Authorised signatory (director)",
+      "values": {
+        "uk": "1. Copy of ID document (ID documents are auto-validated through Onfido if they come from the MAF; if added after the MAF they need Onfido screening in Genesis with the integrated check)\n2. Last name and all given names\n3. Date of birth\n4. Place of birth\n5. Full residential address",
+        "eea": "1. Copy of ID document (ID documents are auto-validated through Onfido if they come from the MAF; if added after the MAF they need Onfido screening in Genesis with the integrated check)\n2. Last name and all given names\n3. Date of birth\n4. Place of birth\n5. Full residential address",
+        "uae": "- Emirates ID or passport copy\n- Residential address (no proof of address required)\n- Email address",
+        "mena_gw": "- National ID or passport copy\n- Residential address (no proof of address required)",
+        "sg": "- Coloured ID document\n- Proof of address dated within 3 months of MAF submission\n- IDV facial verification check",
+        "hk": "- Coloured ID document\n- Residential address information confirmation",
+        "au": "- Coloured ID document\n- Residential address information confirmation",
+        "nz": "- Coloured ID document\n- Proof of address dated within 3 months of MAF submission",
+        "jp": "Must be the Representative Director.\n- Coloured ID document\n- Proof of address dated within 6 months of MAF submission",
+        "usa": "- US persons: no documentation required unless they fail KYC screening at submission\n- Non-US persons: government-issued photo ID\n- Proof of address required if KYC address screening fails\n- No documentation required for US publicly listed companies",
+        "canada": "- Government-issued photo ID"
+      },
+      "ask_merchant": true
+    },
+    {
+      "section": "KYC",
+      "item": "Authorised signatory (non-director / non-UBO)",
+      "values": {
+        "uk": "If the signatory is not a director, obtain documentary evidence authorising the appointment (formal power of attorney or letter of authority), plus:\n- Coloured ID document\n- Residential address information",
+        "eea": "If the signatory is not a director, obtain documentary evidence authorising the appointment (formal power of attorney or letter of authority), plus:\n- Coloured ID document\n- Residential address information",
+        "uae": "Proof of authority: MOA, AOA, board resolution or power of attorney. If the individual is named as authorised signatory on the trade licence, that is sufficient.",
+        "mena_gw": "Proof of authority: board resolution or power of attorney, if the signatory is not named on the CR.",
+        "sg": "- Coloured ID document\n- Proof of address\n- IDV facial verification check\n- Board resolution / power of attorney / CKO letter of authority",
+        "hk": "- Coloured ID document\n- Residential address information confirmation\n- Board resolution / power of attorney / CKO letter of authority",
+        "au": "- Coloured ID document\n- Residential address information confirmation\n- Board resolution / power of attorney / CKO letter of authority",
+        "nz": "- Coloured ID document\n- Proof of address\n- Board resolution / power of attorney / CKO letter of authority\n- The power of attorney must be wet-ink signed",
+        "jp": "- Coloured ID document\n- Proof of address\n- Power of attorney\n- A standard global letter of authority is NOT sufficient on its own to bypass local legal documents",
+        "usa": "- US persons: no documentation required unless they fail KYC screening at submission\n- Non-US persons: government-issued photo ID\n- No documentation required for US publicly listed companies",
+        "canada": "- Government-issued photo ID\n- Board resolution / power of attorney / CKO letter of authority for non-director / non-UBO signers"
+      },
+      "ask_merchant": true,
+      "conditional": "non_director_signatory"
+    },
+    {
+      "section": "KYC",
+      "item": "Directors",
+      "values": {
+        "uk": "Collect DOB, nationality and place of birth — all available on Companies House",
+        "eea": "Collect DOB, nationality and place of birth. First check local registry extracts, AOA/MOA or external sources (Orbis, KYCKR). If not found, collect from the merchant.",
+        "uae": "- Confirmation of the list of directors (an email from the merchant is sufficient) — at least one director\n- Emirates ID or passport copy\n- Residential address (no proof of address required)",
+        "mena_gw": "Not required",
+        "sg": "No further documents if no EDD.\nIf EDD is triggered, collect for one non-signatory director:\n- Coloured ID document\n- Proof of address\n- IDV facial verification check",
+        "hk": "No further documents if no EDD.\nIf EDD is triggered, for one non-signatory director:\n- Coloured ID document\n- Residential address information confirmation",
+        "au": "No further documents if no EDD.\nIf EDD is triggered, for one non-signatory director:\n- Coloured ID document\n- Residential address information confirmation",
+        "nz": "No further documents if no EDD.\nIf EDD is triggered, for one non-signatory director:\n- Coloured ID document\n- Proof of address",
+        "jp": "- Date of birth for ALL directors (for CSRS screening)\nIf EDD is triggered, for one non-signatory director:\n- Coloured ID document",
+        "usa": "N/A",
+        "canada": "No documentation required"
+      },
+      "ask_merchant": true
+    },
+    {
+      "section": "KYC",
+      "item": "UBOs / control person",
+      "values": {
+        "uk": "1. Copy of ID document (ID documents are auto-validated through Onfido if they come from the MAF; if added after the MAF they need Onfido screening in Genesis with the integrated check)\n2. Last name and all given names\n3. Date of birth\n4. Place of birth\n5. Full residential address",
+        "eea": "1. Copy of ID document (ID documents are auto-validated through Onfido if they come from the MAF; if added after the MAF they need Onfido screening in Genesis with the integrated check)\n2. Last name and all given names\n3. Date of birth\n4. Place of birth\n5. Full residential address",
+        "uae": "- Coloured passport copy or Emirates ID\n- Residential address (no proof of address required)",
+        "mena_gw": "Not required",
+        "sg": "- Coloured ID document\n- Proof of address\n- IDV facial verification check",
+        "hk": "- Coloured ID document\n- Residential address information",
+        "au": "- Coloured ID document\n- Residential address information",
+        "nz": "- Coloured ID document\n- Proof of address",
+        "jp": "- Coloured ID document\n- Proof of address dated within 6 months of MAF submission",
+        "usa": "- US persons: no documentation required unless they fail KYC screening at submission\n- Non-US persons: government-issued photo ID\n- No UBO or control person information required for US publicly listed companies",
+        "canada": "- Government-issued photo ID"
+      },
+      "ask_merchant": true
+    },
+    {
+      "section": "KYC",
+      "item": "IDV facial verification",
+      "values": {
+        "sg": "Applicable to CKO SG only. Requires an email address so the IDV request can be sent.\nCNID is not supported as an ID document — passport is the safest document to use."
+      },
+      "ask_merchant": true
+    },
+    {
+      "section": "Bank validation",
+      "item": "Settlement bank account",
+      "values": {
+        "uk": "Formal business bank account document used for settlement — a recent business bank statement, bank letter or other acceptable document on headed paper with the bank logo, showing:\n- Account holder name and account details, including sort code and account number\n- Dated within 12 months of MAF submission\n\nIf the merchant is requesting ESR (e.g. settlement to sister/parent company bank account or settlement out of jurisdiction), make sure the MAF is submitted by the authorised signatory. If not, we require separate confirmation (email or letter) directly from the authorised signatory requesting the ESR arrangement.",
+        "eea": "Formal business bank account document used for settlement — a recent business bank statement, bank letter or other acceptable document on headed paper with the bank logo, showing:\n- Account holder name and account details, including sort code and account number and/or IBAN\n- Dated within 12 months of MAF submission\n\nIf the merchant is requesting ESR (e.g. settlement to sister/parent company bank account or settlement out of jurisdiction), make sure the MAF is submitted by the authorised signatory. If not, we require separate confirmation (email or letter) directly from the authorised signatory requesting the ESR arrangement.",
+        "uae": "Formal bank document (bank confirmation letter or bank statement):\n- Showing account holder name and account details\n- Dated within 12 months of MAF submission\n\nIf the merchant is requesting ESR (e.g. settlement to sister/parent company bank account or settlement out of jurisdiction), make sure the MAF is submitted by the authorised signatory. If not, we require separate confirmation (email or letter) directly from the authorised signatory requesting the ESR arrangement.",
+        "mena_gw": "Gateway applications do not require bank details for settlement. Instead we require the MID details from the third-party local acquirer in the relevant country. The MID details required vary by TPA — check the TPA MID requirements document.",
+        "sg": "Formal bank document (bank confirmation letter or bank statement):\n- Showing account holder name and account details\n- Dated within 12 months of MAF submission\n\nIf the merchant is requesting ESR (e.g. settlement to sister/parent company bank account or settlement out of jurisdiction), make sure the MAF is submitted by the authorised signatory. If not, we require separate confirmation (email or letter) directly from the authorised signatory requesting the ESR arrangement.",
+        "hk": "Formal bank document (bank confirmation letter or bank statement):\n- Showing account holder name and account details\n- Dated within 12 months of MAF submission\n\nIf the merchant is requesting ESR (e.g. settlement to sister/parent company bank account or settlement out of jurisdiction), make sure the MAF is submitted by the authorised signatory. If not, we require separate confirmation (email or letter) directly from the authorised signatory requesting the ESR arrangement.",
+        "au": "Formal bank document (bank confirmation letter or bank statement):\n- Showing account holder name and account details\n- Dated within 12 months of MAF submission\n\nIf the merchant is requesting ESR (e.g. settlement to sister/parent company bank account or settlement out of jurisdiction), make sure the MAF is submitted by the authorised signatory. If not, we require separate confirmation (email or letter) directly from the authorised signatory requesting the ESR arrangement.",
+        "nz": "Formal bank document (bank confirmation letter or bank statement):\n- Showing account holder name and account details\n- Dated within 12 months of MAF submission\n\nIf the merchant is requesting ESR (e.g. settlement to sister/parent company bank account or settlement out of jurisdiction), make sure the MAF is submitted by the authorised signatory. If not, we require separate confirmation (email or letter) directly from the authorised signatory requesting the ESR arrangement.",
+        "jp": "Formal bank document (bank confirmation letter or bank statement):\n- Showing account holder name and account details\n- Dated within 12 months of MAF submission\n\nIf the merchant is requesting ESR (e.g. settlement to sister/parent company bank account or settlement out of jurisdiction), make sure the MAF is submitted by the authorised signatory. If not, we require separate confirmation (email or letter) directly from the authorised signatory requesting the ESR arrangement.",
+        "usa": "Void cheque, bank statement or formal bank letter:\n- Showing account holder entity name and full unredacted account number\n- Dated within 12 months of MAF submission\n\nIf the merchant is requesting ESR (e.g. settlement to sister/parent company bank account or settlement out of jurisdiction), make sure the MAF is submitted by the authorised signatory. If not, we require separate confirmation (email or letter) directly from the authorised signatory requesting the ESR arrangement.",
+        "canada": "Void cheque, bank statement or formal bank letter:\n- Showing account holder entity name and full unredacted account number\n- Dated within 12 months of MAF submission\n\nIf the merchant is requesting ESR (e.g. settlement to sister/parent company bank account or settlement out of jurisdiction), make sure the MAF is submitted by the authorised signatory. If not, we require separate confirmation (email or letter) directly from the authorised signatory requesting the ESR arrangement."
+      },
+      "ask_merchant": true
+    },
+    {
+      "section": "Credit review",
+      "item": "Commercial figures",
+      "values": {
+        "uk": "- Net new volumes or migration of existing volumes? (for existing CKO merchants)\n- Expected annual PV (USD)\n- Estimated annual NR (USD)",
+        "eea": "- Net new volumes or migration of existing volumes? (for existing CKO merchants)\n- Expected annual PV (USD)\n- Estimated annual NR (USD)",
+        "uae": "- Net new volumes or migration of existing volumes? (for existing CKO merchants)\n- Expected annual PV (USD)\n- Estimated annual NR (USD)",
+        "mena_gw": "- Net new volumes or migration of existing volumes? (for existing CKO merchants)\n- Expected annual PV (USD)\n- Estimated annual NR (USD)",
+        "sg": "- Net new volumes or migration of existing volumes? (for existing CKO merchants)\n- Expected annual PV (USD)\n- Estimated annual NR (USD)",
+        "hk": "- Net new volumes or migration of existing volumes? (for existing CKO merchants)\n- Expected annual PV (USD)\n- Estimated annual NR (USD)",
+        "au": "- Net new volumes or migration of existing volumes? (for existing CKO merchants)\n- Expected annual PV (USD)\n- Estimated annual NR (USD)",
+        "nz": "- Net new volumes or migration of existing volumes? (for existing CKO merchants)\n- Expected annual PV (USD)\n- Estimated annual NR (USD)",
+        "jp": "- Net new volumes or migration of existing volumes? (for existing CKO merchants)\n- Expected annual PV (USD)\n- Estimated annual NR (USD)",
+        "usa": "- Net new volumes or migration of existing volumes? (for existing CKO merchants)\n- Expected annual PV (USD)\n- Estimated annual NR (USD)",
+        "canada": "- Net new volumes or migration of existing volumes? (for existing CKO merchants)\n- Expected annual PV (USD)\n- Estimated annual NR (USD)"
+      },
+      "ask_merchant": false,
+      "internal": true
+    },
+    {
+      "section": "Credit review",
+      "item": "Processing statements",
+      "values": {
+        "uk": "- Check the MAC first for specific processing statement / performance requirements (can be 3, 6 or 12 months).\n- With no applicable MAC: 3 months of processing statement summaries showing monthly sales volumes, transaction count, monthly refunds and monthly chargebacks (count and value).\n- Formal PDF documents from the merchant's existing PSPs. Dashboard screenshots accepted if they show all of the above; if not available, a summary will suffice.",
+        "eea": "- Check the MAC first for specific processing statement / performance requirements (can be 3, 6 or 12 months).\n- With no applicable MAC: 3 months of processing statement summaries showing monthly sales volumes, transaction count, monthly refunds and monthly chargebacks (count and value).\n- Formal PDF documents from the merchant's existing PSPs. Dashboard screenshots accepted if they show all of the above; if not available, a summary will suffice.",
+        "uae": "Depending on business model.\n- Check the MAC for specific processing statement / performance requirements.\n- With no applicable MAC: 3 months of processing statement summaries showing monthly sales volumes, monthly refunds and monthly chargebacks, as formal PDFs from the merchant's existing PSPs.\n- Screenshots from the merchant's existing PSP dashboards may be accepted case by case.",
+        "mena_gw": "Not required",
+        "sg": "Depending on business model.\n- Check the MAC for specific processing statement / performance requirements.\n- With no applicable MAC: 3 months of processing statement summaries showing monthly sales volumes, monthly refunds and monthly chargebacks, as formal PDFs from the merchant's existing PSPs.",
+        "hk": "Depending on business model.\n- Check the MAC for specific processing statement / performance requirements.\n- With no applicable MAC: 3 months of processing statement summaries showing monthly sales volumes, monthly refunds and monthly chargebacks, as formal PDFs from the merchant's existing PSPs.",
+        "au": "Depending on business model.\n- Check the MAC for specific processing statement / performance requirements.\n- With no applicable MAC: 3 months of processing statement summaries showing monthly sales volumes, monthly refunds and monthly chargebacks, as formal PDFs from the merchant's existing PSPs.",
+        "nz": "Depending on business model.\n- Check the MAC for specific processing statement / performance requirements.\n- With no applicable MAC: 3 months of processing statement summaries showing monthly sales volumes, monthly refunds and monthly chargebacks, as formal PDFs from the merchant's existing PSPs.",
+        "jp": "Depending on business model.\n- Check the MAC for specific processing statement / performance requirements.\n- With no applicable MAC: 6 months of processing statement summaries showing monthly sales volumes, monthly refunds, monthly chargebacks AND monthly fraud, as formal PDFs from the merchant's existing PSPs.",
+        "usa": "- Check the MAC first for specific processing statement / performance requirements (can be 3, 6 or 12 months).\n- With no applicable MAC: 3 months of processing statement summaries showing monthly sales volumes, transaction count, monthly refunds and monthly chargebacks (count and value).\n- Formal PDF documents from the merchant's existing PSPs. Dashboard screenshots accepted if they show all of the above; if not available, a summary will suffice.",
+        "canada": "- Check the MAC first for specific processing statement / performance requirements (can be 3, 6 or 12 months).\n- With no applicable MAC: 3 months of processing statement summaries showing monthly sales volumes, transaction count, monthly refunds and monthly chargebacks (count and value).\n- Formal PDF documents from the merchant's existing PSPs. Dashboard screenshots accepted if they show all of the above; if not available, a summary will suffice."
+      },
+      "ask_merchant": true
+    },
+    {
+      "section": "Credit review",
+      "item": "Audited financials",
+      "values": {
+        "uk": "Required if:\n- Annual PV > USD 25m, or\n- Total exposure > USD 300k, or\n- High credit risk business\nLast 2 full years + most recent year-to-date.",
+        "eea": "Required if:\n- Annual PV > USD 25m, or\n- Total exposure > USD 300k, or\n- High credit risk business\nLast 2 full years + most recent year-to-date.",
+        "uae": "Required if:\n- Annual PV > USD 25m, or\n- Total exposure > USD 300k, or\n- High credit risk business",
+        "mena_gw": "Not required",
+        "sg": "Required if:\n- Annual PV > USD 25m, or\n- Total exposure > USD 300k, or\n- High credit risk business\n\nAPAC merchants with gross exposure under USD 1.5m and an MCC that is not high credit risk are not required to provide financials. Instead they are subject to mandatory reserves, with the level set case by case.",
+        "hk": "Required if:\n- Annual PV > USD 25m, or\n- Total exposure > USD 300k, or\n- High credit risk business\n\nAPAC merchants with gross exposure under USD 1.5m and an MCC that is not high credit risk are not required to provide financials. Instead they are subject to mandatory reserves, with the level set case by case.",
+        "au": "Required if:\n- Annual PV > USD 25m, or\n- Total exposure > USD 300k, or\n- High credit risk business\n\nAPAC merchants with gross exposure under USD 1.5m and an MCC that is not high credit risk are not required to provide financials. Instead they are subject to mandatory reserves, with the level set case by case.",
+        "nz": "Required if:\n- Annual PV > USD 25m, or\n- Total exposure > USD 300k, or\n- High credit risk business\n\nAPAC merchants with gross exposure under USD 1.5m and an MCC that is not high credit risk are not required to provide financials. Instead they are subject to mandatory reserves, with the level set case by case.",
+        "jp": "Required if:\n- Annual PV > USD 25m, or\n- Total exposure > USD 300k, or\n- High credit risk business\n\nAPAC merchants with gross exposure under USD 1.5m and an MCC that is not high credit risk are not required to provide financials. Instead they are subject to mandatory reserves, with the level set case by case.",
+        "usa": "Required if:\n- Annual PV > USD 25m, or\n- Total exposure > USD 300k, or\n- High credit risk business\nLast 2 full years + most recent year-to-date.",
+        "canada": "Required if:\n- Annual PV > USD 25m, or\n- Total exposure > USD 300k, or\n- High credit risk business\nLast 2 full years + most recent year-to-date."
+      },
+      "ask_merchant": true,
+      "long_lead": true
+    },
+    {
+      "section": "Other",
+      "item": "3DS questionnaire",
+      "values": {
+        "jp": "Japan only. Submission of the completed 3DS questionnaire is a strict regulatory requirement for all Japan merchants, not a CKO-specific policy — there is no alternative.\nTemplate: https://drive.google.com/drive/folders/1DamEDvhuSTvcitkIqqwitEaZxAi2dvw8"
+      },
+      "ask_merchant": true
+    }
+  ],
+  "acceptable_documents": {
+    "ID documents": {
+      "accepted": [
+        "In-date passport copy in colour, all four sides shown",
+        "In-date national ID copy in colour, both sides",
+        "In-date driving licence in colour, both sides (EEA & UK, NORAM; APAC: AU & NZ)",
+        "[JP] Japanese nationals: driving licence (both sides), My Number Card (front only), or passport issued by the Japanese government",
+        "[JP] Non-Japanese nationals resident in Japan: foreign resident card or certificate of permanent resident",
+        "[JP] Non-Japanese nationals not resident in Japan: passport"
+      ],
+      "not_accepted": [
+        "Black & white copies, unclear or fuzzy documents, photos of photos, screen photos, trimmed documents, expired or forged documents, Estonian e-residency cards, provisional driving licences"
+      ],
+      "alternatives": [
+        "Lawyer / in-house legal attestation letter of the individual's full legal name, DOB, nationality and ID / passport number (subject to Compliance approval)",
+        "For high-profile individuals: evidence of public engagements or other relevant publicly available information (subject to Compliance approval)"
+      ]
+    },
+    "Proof of address (individuals)": {
+      "accepted": [
+        "Utility or telecommunications bill showing address details (within 3 months)",
+        "Bank or credit card statement showing address details (within 3 months)",
+        "Correspondence from a government agency showing address details (within 3 months)",
+        "National ID card or driving licence (both sides) showing address details",
+        "[AU & HK] Residential address information only — no document needed; can come from registry extracts or merchant email",
+        "[NZ] Low-risk standard onboarding can rely on residential address information confirmation — no document needed",
+        "[JP] Japanese nationals: driving licence (both sides) or My Number Card (front). Non-Japanese resident in Japan: foreign resident card or certificate of permanent resident"
+      ],
+      "alternatives": [
+        "Lawyer / in-house legal attestation letter of the individual's residential address (subject to Compliance approval)",
+        "At minimum we must be able to validate country of residence"
+      ]
+    },
+    "Proof of address (legal entity)": {
+      "accepted": [
+        "Utility or telecommunications bill showing address details",
+        "Signed office tenancy agreement",
+        "Valid proof of tax registration / tax payment",
+        "Employment contract or payslip of an employee (not CEO / director) showing address details",
+        "[HK & JP] Entity proof of address not required"
+      ],
+      "alternatives": [
+        "Invoices billed to the merchant showing address details, e.g. cleaning, waste collection, office plant maintenance (subject to Compliance approval)",
+        "Regulatory licences showing address details (subject to Compliance approval)"
+      ]
+    },
+    "Ownership structure chart": {
+      "accepted": [
+        "Corporate structure chart signed by a legal representative (director, signatory, UBO, senior management, in-house legal) and dated no more than 12 months before MAF submission",
+        "Chart must show country of incorporation and shareholding percentages of all entities — contracting entity, intermediate entities, ultimate controlling entity / individuals",
+        "Details of all UBOs owning 25% or more of the corporate group",
+        "[CKO SAS / EEA] Must be certified by a competent authority — notary, lawyer, solicitor or qualified chartered accountant",
+        "ORBIS shareholding structure report, if the information is public and the report shows all the necessary details",
+        "Not required where the structure is straightforward, e.g. no intermediate or controlling companies and the contracting entity is held entirely by individuals (does not apply to CKO SAS or CKO Canada)"
+      ],
+      "alternatives": [
+        "If the ultimate controlling entity is publicly listed, its latest annual report sometimes contains the complete corporate organisational chart (subject to Compliance approval)"
+      ]
+    },
+    "Authorised signatory proof of authority": {
+      "accepted": [
+        "MOA",
+        "AOA",
+        "Board resolution",
+        "Power of attorney",
+        "The individual being named as authorised signatory on the trade licence / commercial register is sufficient"
+      ],
+      "alternatives": [
+        "A letter dated and signed by a senior representative (legal counsel, head of compliance) confirming the signatory's authority to sign for / represent the contracting entity (subject to Compliance approval)"
+      ]
+    },
+    "Processing statements": {
+      "accepted": [
+        "PDF format, formal processing statement summaries from the merchant's existing PSP showing monthly sales volumes, transaction count, monthly refunds and monthly chargebacks (count)",
+        "Screenshot of their PSP dashboard, as long as it shows all of the above"
+      ],
+      "alternatives": [
+        "If the merchant only has mobile apps and no PSP statements, use Google Play Store / iOS App Store dashboard statements showing sales and refund volumes",
+        "If still not feasible, a summary sent by email from the merchant will suffice"
+      ]
+    },
+    "Financial statements": {
+      "accepted": [
+        "Last 2 full years of audited financial statements; where no audit exists, management-prepared financials are accepted",
+        "Most recent year-to-date management-prepared financials including P&L, balance sheet and statement of cash flows",
+        "Where none of the above exist, a formal business plan with projections, P&L, costs and operations will suffice — depends heavily on the tenure of the business (e.g. start-ups)"
+      ],
+      "alternatives": [
+        "If the contracting entity has no financials, request financials from a sister, holding or parent company — note we will likely then require that entity to join the legal contracts for joint & several liability",
+        "[APAC] Gross exposure under USD 1.5m on a non-high-credit-risk MCC: no financials required, mandatory reserves instead (level set case by case)"
+      ]
+    }
+  },
+  "commercial_pack": [
+    "Signed pricing schedule / quote",
+    "MSA (and accession agreement where the entity joins an existing group contract)",
+    "MAF submitted by the authorised signatory — send the MAF link once pricing is signed",
+    "All applicable MIDs (gateway applications — one per acquirer / scheme, e.g. MPGS, NPG, CYBS)",
+    "Confirmation of whether an accession agreement will be signed",
+    "AML/CTF questionnaire and the merchant's AML/KYC policy (regulated / financial-services merchants)",
+    "Regulatory authorisation or licence, where the business model is regulated",
+    "Business plan or 12-24 month forecast, for start-ups, JVs and pre-revenue entities"
+  ]
+}
