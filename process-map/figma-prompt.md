@@ -312,3 +312,22 @@ changes (MCRs, periodic reviews by AM).
 - Compliance steps and owners.
 - SE and IE steps.
 - Downstream steps for APMs, VAS, Issuing, Crypto, Platforms.
+
+---
+
+## PART D: Full detail (every step, team and tool)
+
+The full inventory is in `process-map/full-onboarding-process.md`. To build the detailed
+board, paste each section from that file into Figma after this instruction:
+
+> Add the following to the board. Use each row of the step tables as one process box in
+> the lane of the "Who" team. Put the "Tools" entries as grey chips under the box and the
+> "Output" as small text on the outgoing arrow. Keep every TBC as a yellow TBC tag.
+
+Then, in order:
+1. Section 1 (Team register) as a frame titled "Teams and roles", top of the board.
+2. Section 2 (Tool register) as a frame titled "Tools and systems", next to it, grouped
+   2a core systems, 2b AI agents, 2c policies and guides, 2d external data, 2e channels.
+3. Sections 3 and 4 (matrices) as two table frames under the registers.
+4. Section 5, one stage at a time, into the stage columns.
+5. Section 6 as the "Open questions / to validate" frame, bottom-right.
