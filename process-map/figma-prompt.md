@@ -369,6 +369,8 @@ board, paste each section from that file into Figma after this instruction:
 > Add the following to the board. Use each row of the step tables as one process box in
 > the lane of the "Who" team. Put the "Tools" entries as grey chips under the box and the
 > "Output" as small text on the outgoing arrow. Keep every TBC as a yellow TBC tag.
+> Follow the layout rules in Part A: no overlapping lines or objects, no cut-off or
+> covered text. Keep BDR / Sales steps left of the DM entry gate.
 
 Then, in order:
 1. Section 1 (Team register) as a frame titled "Teams and roles", top of the board.
