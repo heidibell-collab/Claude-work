@@ -28,7 +28,7 @@ Hi all, I'm off from [date] to [date], so here's everything you need to finish t
 *What to do*
 1. Reply in this thread with the stages you're taking, so nothing gets done twice. Suggested split is at the bottom, but swap if it suits you better
 2. For each stage, work through the *TBC / to validate* panel and any "TBC" under a step
-3. Get the answer from the team that owns it (listed below). Please don't fill a TBC from memory or a best guess
+3. Get the answer from the team that owns it (listed below). Please don't fill a TBC from memory or a best guess. I've messaged each team with what we need and why, and told them their replies go to you. If a team hasn't replied after 3 working days, please chase them in the same thread
 4. Confirmed answer → edit the text directly and add a FigJam comment saying who confirmed it, e.g. "Confirmed by [name], Underwriting, 12 Jan"
 5. Not sure, or the team disagrees with a step → leave it as TBC and add a comment with what you found
 6. Once a TBC is answered, delete it from the panel. Anything still open stays there
