@@ -20,13 +20,21 @@ crisp, scannable and accurate.
 not given below, put a yellow "TBC" tag on it. Never fill a gap with a guess.
 
 **Layout**
-- Left to right: 11 stage columns, in this order, each with a numbered header:
-  1 Opportunity & Deal Intake | 2 NDA | 3 Quote & Pricing (Standard + Breakglass) |
+- The process is sequential, not side by side. Left to right, these stage columns, in
+  this order, each with a numbered header (numbers follow the source docs):
+  1a Lead to opportunity (Commercial only) | 2 NDA |
+  **▶ DM ENTRY GATE** |
+  1b DM deal intake | 3 Quote & Pricing (Standard + Breakglass) |
   4 Pre-vets & Questionnaires | 5 Merchant Application Form (MAF) | 6 Underwriting |
   7 Merchant Contracts | 8 Pricing Configuration | 9 MLRO & Payouts |
   11 Go-live & Handoff to AM.
-  Step 10 (Escalations & Chasing) is NOT a column: draw it as a thin band running under
-  every column, from Step 1 to Step 11.
+- **DM entry gate:** a full-height vertical divider between "2 NDA" and "1b DM deal
+  intake", labelled "DM enters here: opportunity reaches Propose / Trade, or NDA signed".
+  Everything left of the gate is Commercial's work (BDR, Sales). The Deal Management lane
+  is EMPTY left of the gate, except the one NDA DSR box described in Stage 2. BDR and DM
+  boxes must never sit in the same column.
+- Step 10 (Escalations & Chasing) is NOT a column: draw it as a thin band under the
+  columns, starting at the DM entry gate and running to Step 11.
 - Under the column headers, one row per stage with these fixed fields, same order in every
   column: **Starts when | Ends when | DM owns | Tools | Teams involved | Key decisions |
   Hands off to | Known gaps | TBC**.
@@ -62,6 +70,27 @@ not given below, put a yellow "TBC" tag on it. Never fill a gap with a guess.
 - Title frame: "Deal Management process map: SF account to AM handoff — DRAFT v0.1,
   Internal". Add "Owner: TBC" and "Last validated: TBC".
 
+**Layout rules: no overlaps, no cut-off text (apply to every part you add)**
+- Every box auto-sizes to fit its full text. Never truncate, shrink below 14 pt, or use
+  "…". If a label is too long, make the box taller, not the text smaller.
+- Leave at least 40 px between any two boxes, chips, stickies or tags, and at least
+  60 px between columns. Make each lane tall enough for its tallest box plus its chips.
+- No object sits on top of another. Tool chips go directly under their box, inside the
+  same lane. Gap stickies, TBC tags and validation stamps go in the top-right corner
+  margin of the box they belong to, never over text or another box.
+- Connectors: right-angle (elbow) lines only, routed through the white space between
+  boxes. No connector crosses through a box, a label or another connector's label. Where
+  two connectors must cross, use a line jump. Connectors entering the same box use
+  different sides or are spaced apart; never stack them on one another.
+- Arrow labels sit beside the line, not on top of it, and never touch a box.
+- Long flows inside one column wrap downwards in the same lane, with a clear arrow,
+  rather than spilling into the next column.
+- Swimlane titles are pinned on the left and stay fully visible; column headers stay
+  fully visible across the top.
+- When finished, check the whole board: if any text is clipped, covered or overlapping,
+  or any line overlaps another line or a box, move things apart and fix it before
+  stopping.
+
 **Service levels to show (as a toggle or note on the DM lane)**
 - Full DM service: Tier 1 Gold, DM runs the deal end to end.
 - Ad hoc: other tiers, DM does the pieces Commercial asks for.
@@ -73,12 +102,25 @@ not given below, put a yellow "TBC" tag on it. Never fill a gap with a guess.
 
 ## PART B: Stage blocks
 
-### Stage 1 — Opportunity & Deal Intake
-- Starts when: Commercial loops DM in (DSR, Slack or email), usually at Propose or Trade.
+### Stage 1a — Lead to opportunity (Commercial only, before DM)
+- Starts when: a lead comes in.
+- Ends when: the opportunity exists and is moving towards Propose / Trade. DM is not on
+  the deal yet.
+- Flow (Commercial lane only): BDR converts lead and creates the account → Sales takes
+  over the account → Sales runs Discover and Explore with the merchant → Sales creates one
+  account per legal entity + opportunity (New Business, or New Business Cross-sell) →
+  Sales tells Partnerships if partner-sourced → next: Stage 2 NDA.
+- Tools: Salesforce (accounts, opportunities, D&B search).
+- Teams: BDR, Sales, AM (cross-sell on managed accounts), Partnerships.
+- Gaps: 1-G2 SF set-up errors; 1-G4 secure merchant number copied by hand; 1-G5 out of
+  date guides.
+
+### Stage 1b — DM deal intake (first stage after the DM entry gate)
+- Starts when: the opportunity reaches Propose / Trade, or the NDA is signed, and
+  Commercial loops DM in (DSR, Slack or email).
 - Ends when: DM assigned, account and opportunity correct in Salesforce, tier known,
   deal routed to Step 3 (no/wrong quote) or Steps 4 + 5 (quote correct).
-- Flow: BDR converts lead → Sales creates one account per legal entity + opportunity
-  (New Business or New Business Cross-sell) → Commercial loops DM in → DM assigns self →
+- Flow: Commercial loops DM in → DM assigns self →
   DM account check (tier, legal entity name, region = country of incorporation, CKO
   Merchant / secure merchant number, client ID, currency, org structure) → DM opportunity
   check (type, name, close date, MCC / risk settings, products, quote, MENAP: gateway or
@@ -87,14 +129,18 @@ not given below, put a yellow "TBC" tag on it. Never fill a gap with a guess.
   with Commercial → Decision "Quote correct?" → route on.
 - Decisions: DM deal or not? New logo or existing merchant? Structure right?
 - Tools: Salesforce (DSR, accounts, opportunities, D&B search), CAT, Genesis, Slack, email.
-- Teams: BDR, Sales, AM, DM, Salesforce support, Merchant Configuration, Partnerships.
-- Gaps: 1-G1 no single intake channel; 1-G2 SF set-up errors; 1-G3 no SF↔CAT back-sync;
-  1-G6 DSR routing by owner location; 1-G7 no pick-up SLA.
+- Teams: Sales, DM, Salesforce support, Merchant Configuration.
+- Gaps: 1-G1 no single intake channel; 1-G3 no SF↔CAT back-sync; 1-G6 DSR routing by
+  owner location; 1-G7 no pick-up SLA.
 - TBC: DM pick-up time; Finance Go Live trigger rule (C5).
 
-### Stage 2 — NDA
+### Stage 2 — NDA (before the DM entry gate)
 - Starts when: Commercial needs an NDA before sharing commercials, or merchant asks
   Checkout to sign theirs.
+- Placement: oneNDA steps sit in the Commercial lane. The merchant's-own-NDA review is a
+  single grouped box in the DM lane labelled "DM NDA review (NDA DSR support only, not
+  deal entry)". **TBC tag on it: confirm whether DM reviews third-party NDAs before the
+  entry gate, as the Step 2 doc says.** The signed NDA's arrow leads to the DM entry gate.
 - Ends when: NDA signed by both sides and saved on the NDA DSR.
 - Flow: Commercial offers English oneNDA (DocuSign in SF) → Decision "Signs as is?" yes →
   signature. No → merchant's own NDA → Commercial raises NDA DSR → DM checks oneNDA was

@@ -149,15 +149,15 @@ Service levels used throughout:
 
 ● = does work in this stage · ○ = consulted / sometimes · blank = not involved per sources
 
-| Team | 1 Intake | 2 NDA | 3 Quote | 4 Pre-vet | 5 MAF | 6 UW | 7 Contract | 8 Config | 9 Payouts | 10 Chase | 11 Go-live |
+| Team | 1a Lead→opp / 1b DM intake | 2 NDA | 3 Quote | 4 Pre-vet | 5 MAF | 6 UW | 7 Contract | 8 Config | 9 Payouts | 10 Chase | 11 Go-live |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Merchant | | ● | ● | ● | ● | ● | ● | ○ | ● | ○ | ● |
-| BDR | ● | | | | | | | | | | |
+| BDR | ● (1a only) | | | | | | | | | | |
 | Sales | ● | ● | ● | ● | ● | ○ | ● | ● | ○ | ○ | ● |
 | Account Management | ○ | ○ | ○ | ○ | | | ○ | | ● | | ● |
 | Commercial Director | | ● | | | | | | | | ○ | |
 | Partnerships | ○ | | | | | | | | | | |
-| Deal Management | ● | ● | ● | ● | ● | ● | ● | ● | ● | ● | ● |
+| Deal Management | ● (1b only) | ○ NDA DSR | ● | ● | ● | ● | ● | ● | ● | ● | ● |
 | DM leadership | | | | | | | | | | ● | ○ |
 | Salesforce support | ○ | | | | | | | | | | |
 | Pricing team / margin approvers | | | ● | | | | ○ | | | ○ | |
@@ -218,8 +218,12 @@ Service levels used throughout:
 
 Format: **# · Step · Who · Tools · Output.** DM steps in bold.
 
-### Stage 1 — Opportunity and deal intake
-Starts: Commercial loops DM in (usually Propose / Trade). Ends: structure correct, tier known, routed on.
+The process is sequential. Stage 1a and the oneNDA part of Stage 2 are Commercial
+only; **DM enters when the opportunity reaches Propose / Trade, or the NDA is signed**
+(the DM entry gate). BDR and DM do not work side by side.
+
+### Stage 1a — Lead to opportunity (Commercial only, before DM)
+Starts: lead comes in. Ends: opportunity exists and is heading to Propose / Trade.
 
 | # | Step | Who | Tools | Output |
 |---|---|---|---|---|
@@ -227,16 +231,28 @@ Starts: Commercial loops DM in (usually Propose / Trade). Ends: structure correc
 | 1.2 | Discover + Explore with merchant | Sales | SF opportunity | Merchant needs |
 | 1.3 | Create one account + opportunity per legal entity | Sales (AM for managed cross-sell) | SF accounts, opportunities | NB or NB Cross-sell opp |
 | 1.4 | Tell Partnerships if partner-sourced | Sales | Email / Slack | Partner tagged |
+| → | Next: Stage 2 NDA | | | |
+
+### ▶ DM entry gate
+Opportunity reaches Propose / Trade, or NDA signed → Commercial loops DM in.
+
+### Stage 1b — DM deal intake
+Starts: DM entry gate. Ends: structure correct, tier known, routed on.
+
+| # | Step | Who | Tools | Output |
+|---|---|---|---|---|
 | 1.5 | Loop DM in | Sales | SF DSR, Slack or email | Request routed by owner's region |
 | 1.6 | **Assign self; check deal is DM scope** | DM | SF opportunity | DM on opp |
 | 1.7 | **Account check** (tier, legal name, region, alias + secure merchant no., client ID, currency, org structure) | DM | SF, CAT | Fix list |
 | 1.8 | **Opportunity check** (type, name, close date, MCC / risk, products, quote, MENAP gateway vs acquiring) | DM | SF, MCC guide | Fix list |
 | 1.9 | Fix errors | Sales; Salesforce support (alias); MC (CAT) | SF, CAT | Correct structure |
 | 1.10 | **Alignment call** | DM + Sales | Call (TBC) | Org chart, roles agreed |
-| 1.11 | **Route on**: no / wrong quote → 3; NDA needed → 2; quote OK → 4 + 5; MRO / PayFac → start pre-vet now | DM | SF | Next stage |
+| 1.11 | **Route on**: no / wrong quote → 3; quote OK → 4 + 5; MRO / PayFac → start pre-vet now | DM | SF | Next stage |
 
-### Stage 2 — NDA
-Starts: commercials need sharing. Ends: signed NDA on the DSR.
+### Stage 2 — NDA (before the DM entry gate)
+Starts: commercials need sharing. Ends: signed NDA on the DSR → DM entry gate.
+oneNDA steps are Commercial's. Steps 2.4–2.9 are DM's NDA DSR support, which the Step 2
+doc places with DM: **TBC whether this happens before DM joins the deal.**
 
 | # | Step | Who | Tools | Output |
 |---|---|---|---|---|
